@@ -1,0 +1,363 @@
+/* Import font */
+@import url("https://fonts.googleapis.com/css2?family=Lato&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  background: #f9fafb;
+  color: #333;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a0f3d;
+  color: #fff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #fff;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background: #00bcd4;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #00bcd4;
+}
+
+/* Mobile Menu */
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  background: #0a0f3d;
+  color: #fff;
+  text-align: center;
+  padding: 4rem 2rem;
+  animation: fadeInUp 1.2s ease;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+/* Buttons */
+.btn {
+  background: #00bcd4;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  display: inline-block;
+  transition: transform 0.3s, background 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #0097a7;
+  transform: scale(1.05);
+}
+
+.btn-dark {
+  /* Style for the darker button in the form */
+  background: #0a0f3d;
+}
+
+.btn-dark:hover {
+  background: #1a1f50;
+}
+
+/* Features Intro & Pricing Intro */
+.features-intro,
+.pricing-intro {
+  text-align: center;
+  padding: 3rem 2rem;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  /* Reduced translateY for a subtler effect */
+  transform: translateY(-3px); 
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Page Header (Features page) */
+.page-header {
+  background: #00bcd4;
+  color: #fff;
+  text-align: center;
+  padding: 3rem 2rem;
+  animation: fadeInDown 1s ease;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 3rem 2rem;
+}
+
+/* Docs Page Layout */
+.docs-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.sidebar {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.sidebar h3 {
+  margin-bottom: 1rem;
+  color: #0a0f3d;
+}
+
+.sidebar a {
+  display: block;
+  padding: 0.5rem 0;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover {
+  color: #00bcd4;
+}
+
+.docs-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  animation: fadeIn 1s ease;
+}
+
+.docs-content h1, .docs-content h2 {
+  margin-bottom: 1rem;
+  color: #0a0f3d;
+}
+
+.docs-content h2 {
+  /* Spacing for sub-sections */
+  margin-top: 2rem; 
+}
+
+/* --- New Section: Demo Form Styling --- */
+.demo-form-section {
+  padding: 3rem 2rem;
+}
+
+.demo-form-section .container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.demo-form-section h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #0a0f3d;
+}
+
+.read-more {
+  color: #00bcd4;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 2rem;
+}
+
+.demo-form h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  color: #0a0f3d;
+}
+
+.demo-form input[type="text"],
+.demo-form input[type="email"] {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+/* --- New Author Credit Styling --- */
+.author-credit {
+  text-align: center;
+  margin: 1.5rem 0 1rem;
+  font-size: 0.9rem;
+  color: #777; /* Lighter color for subtle credit */
+}
+/* --- End New Author Credit Styling --- */
+
+/* Stats Styling */
+.stats {
+  margin-top: 3rem;
+  border-top: 1px solid #eee;
+  padding-top: 2rem;
+}
+
+.stats p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.stats strong {
+  font-size: 1.5rem;
+  color: #00bcd4;
+  margin-right: 0.5rem;
+}
+/* --- End Demo Form Styling --- */
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #0a0f3d;
+  color: #fff;
+  margin-top: 3rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Media Queries for Mobile Responsiveness (FIXES) --- */
+@media (max-width: 768px) {
+  /* Navbar Mobile Menu Fixes */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #0a0f3d;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 1rem;
+    /* Added subtle styling for mobile menu */
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  }
+  
+  .nav-links li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #1a1f50; 
+  }
+
+  .nav-links li:last-child {
+    border-bottom: none;
+  }
+
+  #menu-toggle:checked + .menu-icon + .nav-links {
+    display: flex;
+    animation: fadeIn 0.4s ease-in-out;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+  
+  /* Docs Page Layout Fix */
+  .docs-container {
+    /* Stacks the sidebar and main content vertically on small screens */
+    grid-template-columns: 1fr; 
+  }
+}
